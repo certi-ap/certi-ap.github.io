@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Certi A&amp;P: encuentra el certificado de cada cliente</title>
+<meta name="description" content="Programa para asesorías: busca el certificado digital de un cliente escribiendo su nombre, en Chrome, Edge y Adobe.">
+<link rel="icon" href="logo.png">
+<style>
+  :root{--marino:#091B34;--claro:#1B3355;--pizarra:#4C6682;--bruma:#C3D3E5;--niebla:#EFF4FA;--blanco:#fff}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--niebla);color:var(--marino);font:17px/1.6 Roboto,"Segoe UI",system-ui,sans-serif}
+  .ancho{max-width:1080px;margin:0 auto;padding-inline:24px}
+  header{padding-block:24px}
+  .marca{display:flex;align-items:center;gap:12px;font-size:22px}
+  .marca img{width:40px;height:40px}
+  h1{font-size:clamp(34px,5.4vw,56px);line-height:1.1;font-weight:400;letter-spacing:-.02em;margin:0 0 20px;max-width:17ch;text-wrap:balance}
+  h2{font-size:clamp(26px,3.4vw,34px);line-height:1.2;font-weight:400;letter-spacing:-.01em;margin:0 0 28px;text-wrap:balance}
+  h3{font-size:19px;font-weight:600;margin:0 0 6px}
+  p{margin:0 0 12px;max-width:62ch}
+  .suave{color:var(--pizarra)}
+  .inicio{padding-block:40px 64px}
+  .inicio>p{font-size:20px;max-width:52ch}
+  .bajar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin:28px 0 48px}
+  .boton{display:inline-block;background:var(--marino);color:var(--blanco);text-decoration:none;border-radius:999px;padding:15px 34px;font-size:18px;font-weight:500}
+  .boton:hover{background:var(--claro)}
+  a:focus-visible,summary:focus-visible{outline:3px solid #2F7DB8;outline-offset:3px;border-radius:6px}
+  .boton:focus-visible{border-radius:999px}
+  .contacto{margin:24px 0 0}
+  .telefono{font-size:20px}
+  p a,.telefono{color:var(--marino);text-underline-offset:4px}
+  .captura{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--bruma)}
+  section.blanca{background:var(--blanco);padding-block:64px}
+  section.gris{padding-block:64px}
+  .dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:56px;align-items:center}
+  .lista{list-style:none;margin:0;padding:0;display:grid;gap:24px}
+  .lista p{margin:0}
+  .pasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .pasos li{background:var(--blanco);border-radius:16px;padding:24px;display:flex;flex-direction:column}
+  .pasos b.n{font-size:15px;font-weight:500;color:var(--pizarra)}
+  .pasos p{font-size:16px}
+  .dibujo{margin-top:auto;border:1px solid var(--bruma);border-radius:10px;padding:14px;font-size:13px;line-height:1.45;min-height:172px;display:flex;flex-direction:column;justify-content:center;gap:10px;background:var(--niebla)}
+  .dibujo .fila{display:flex;align-items:center;gap:10px;background:var(--blanco);border-radius:8px;padding:10px 12px}
+  .dibujo img{width:26px;height:26px}
+  .windows{background:#1F5FA8;color:#fff;justify-content:flex-start}
+  .windows strong{font-size:15px;font-weight:500}
+  .windows u{text-underline-offset:3px}
+  .windows .tecla{align-self:flex-end;margin-top:auto;border:1px solid #fff;padding:5px 10px}
+  .nota{margin-top:24px;font-size:16px}
+  details{border-top:1px solid var(--bruma);padding:18px 0}
+  details:last-of-type{border-bottom:1px solid var(--bruma)}
+  summary{cursor:pointer;font-size:18px;font-weight:500}
+  details p{margin:10px 0 0}
+  footer{padding-block:32px 48px;font-size:15px;color:var(--pizarra)}
+  @media (max-width:820px){.dos,.pasos{grid-template-columns:minmax(0,1fr)}.dos{gap:36px}.dibujo{margin-top:8px}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="ancho"><div class="marca"><img src="logo.png" alt=""><span>Certi A&amp;P</span></div></header>
+
+<main>
+<div class="ancho inicio">
+  <h1>El certificado de cada cliente, en segundos</h1>
+  <p>Cuando la web te pide un certificado, escribes el nombre del cliente y eliges el suyo. Sin recorrer una lista con cientos de nombres.</p>
+  <div class="bajar">
+    <a class="boton" href="Certi-1.2.0.exe" download="Certi A&amp;P.exe">Probar 30 días gratis</a>
+    <span class="suave">Sin registro ni tarjeta. Para Windows 10 y 11.</span>
+  </div>
+  <img class="captura" src="ventana.png" width="1350" height="900" alt="Ventana de Certi A&amp;P: a la izquierda, la lista de certificados con los días que les quedan; a la derecha, botones para entrar en la Agencia Tributaria, la Seguridad Social y otros organismos.">
+  <p class="suave nota">Los clientes de las imágenes son inventados.</p>
+</div>
+
+<section class="blanca"><div class="ancho dos">
+  <div>
+    <h2>Lo que hace por ti</h2>
+    <ul class="lista">
+      <li><h3>Busca por nombre, NIF o empresa</h3><p class="suave">Cuando Chrome, Edge o Adobe piden un certificado, el buscador aparece al lado sin que hagas nada.</p></li>
+      <li><h3>Deja tus favoritos los primeros</h3><p class="suave">Marca con una estrella los que usas cada día.</p></li>
+      <li><h3>Avisa de los que van a caducar</h3><p class="suave">Cada certificado lleva una etiqueta de color con el tiempo que le queda.</p></li>
+      <li><h3>Entra directo en los organismos</h3><p class="suave">Agencia Tributaria, Seguridad Social, SEPE, DGT, DEHú, Catastro y el Registro electrónico, con el certificado que elijas.</p></li>
+    </ul>
+  </div>
+  <img class="captura" src="panel.png" alt="Buscador de Certi A&amp;P con la palabra «ejemplo» escrita y los certificados que coinciden.">
+</div></section>
+
+<section class="gris" id="instalar"><div class="ancho">
+  <h2>Cómo se instala</h2>
+  <ol class="pasos">
+    <li><b class="n">Paso 1</b><h3>Descárgalo</h3><p class="suave">Pulsa «Probar 30 días gratis». Si el navegador dice que no es un archivo habitual, elige «Conservar».</p>
+      <div class="dibujo" aria-hidden="true"><div class="fila"><img src="logo.png" alt=""><span>Certi A&amp;P.exe<br><span class="suave">Descargado</span></span></div></div></li>
+    <li><b class="n">Paso 2</b><h3>Ábrelo</h3><p class="suave">Si Windows avisa de que no conoce al autor, pulsa «Más información» y «Ejecutar de todas formas».</p>
+      <div class="dibujo windows" aria-hidden="true"><strong>Windows protegió su PC</strong><u>Más información</u><span class="tecla">Ejecutar de todas formas</span></div></li>
+    <li><b class="n">Paso 3</b><h3>Ya está</h3><p class="suave">Se instala solo y queda en la lupa junto al reloj. Se abre al encender el ordenador.</p>
+      <div class="dibujo" aria-hidden="true"><div class="fila" style="justify-content:flex-end"><img src="logo.png" alt=""><span>9:30<br>14/12/2026</span></div></div></li>
+  </ol>
+  <p class="suave nota">El aviso del paso 2 sale porque el programa es nuevo y todavía no lleva una firma comercial. Descárgalo siempre desde esta página. Si en tu oficina los ordenadores los lleva un informático, pregúntale antes.</p>
+</div></section>
+
+<section class="blanca"><div class="ancho">
+  <h2>Antes de instalarlo</h2>
+  <details><summary>¿Envía los datos de mis clientes a algún sitio?</summary><p class="suave">No. Los certificados no salen de tu ordenador. El programa solo se conecta a esta página para ver si hay una versión nueva, y a los organismos cuando tú entras en ellos.</p></details>
+  <details><summary>¿Qué pasa cuando terminan los 30 días?</summary><p class="suave">El buscador deja de aparecer hasta que pongas tu clave, que recibes <a href="#contacto">al comprarlo</a>. No se borra nada: tus certificados y tus favoritos siguen como estaban.</p></details>
+  <details><summary>¿Puede firmar o presentar algo sin que yo lo sepa?</summary><p class="suave">No. Elige el certificado que tú le dices; presentar y firmar lo haces siempre tú. Comprueba en la web el nombre del cliente antes de presentar nada.</p></details>
+  <details><summary>¿Cómo se actualiza?</summary><p class="suave">Solo, cuando no lo estás usando. Después sale un aviso con lo que ha cambiado.</p></details>
+  <details><summary>¿Cómo se quita?</summary><p class="suave">En Windows, abre Configuración, Aplicaciones, Aplicaciones instaladas. Busca Certi A&amp;P y pulsa Desinstalar.</p></details>
+</div></section>
+
+<section class="gris" id="contacto"><div class="ancho">
+  <h2>Para comprarlo o preguntar algo</h2>
+  <p>Escríbeme por WhatsApp y te respondo en cuanto pueda. Si te falla la instalación, te ayudo.</p>
+  <div class="bajar contacto">
+    <a class="boton" href="https://wa.me/34602634163?text=Hola%2C%20te%20escribo%20por%20Certi%20A%26P.">Escribir por WhatsApp</a>
+    <a class="telefono" href="tel:+34602634163">602 634 163</a>
+  </div>
+</div></section>
+</main>
+
+<footer class="ancho">Certi A&amp;P, versión <span id="version">1.2.0</span>. Es un programa independiente: no pertenece a ningún organismo público, ni a Google, Microsoft o Adobe.</footer>
+</body>
+</html>
