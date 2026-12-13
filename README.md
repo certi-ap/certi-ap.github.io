@@ -1,3 +1,3 @@
 # Certi A&P
 
-Archivos de actualización del programa. No hace falta descargar nada de aquí: el programa se actualiza solo.
+Programa y página de descarga: https://certi-ap.github.io
