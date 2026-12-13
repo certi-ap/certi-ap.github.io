@@ -1,0 +1,8 @@
+# Solo se publican estos archivos; cualquier otro (por ejemplo, la clave) se queda fuera
+*
+!.gitignore
+!.gitattributes
+!README.md
+!version.txt
+!Certi-*.exe
+!Roboto-LICENCIA.txt
